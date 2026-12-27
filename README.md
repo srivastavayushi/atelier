@@ -1,23 +1,20 @@
 # Atelier
 
-A workshop for building small, practical prompt-engineering projects.
+A workshop for building one practical tool per lesson.
 
-These projects are inspired by the [Prompt Engineering: Techniques & Patterns
+Each tool combines the lesson's related capabilities in one place instead of
+splitting them into separate projects. The first tool is inspired by the
+[Prompt Engineering: Techniques & Patterns
 lesson](https://github.com/rohitg00/ai-engineering-from-scratch/tree/main/phases/11-llm-engineering/01-prompt-engineering).
-They explore reusable prompt patterns, evaluation, and provider-specific
-request formats.
 
-## Projects
+## Lesson tools
 
-| Project | What you will build |
+| Lesson | Tool capabilities |
 |---|---|
-| [Prompt Pattern Playground](projects/01-prompt-pattern-playground/) | Render reusable prompt patterns from validated variables. |
-| [Prompt Evaluation Lab](projects/02-prompt-evaluation-lab/) | Score prompt outputs against explicit, repeatable criteria. |
-| [Provider Request Workbench](projects/03-provider-request-workbench/) | Translate a common prompt into provider-shaped request payloads. |
+| [Prompt Engineering](projects/11-01-prompt-engineering/) | Build prompt patterns, render prompts, format provider requests, evaluate outputs, and compare results. |
 
 ## Getting started
 
-The projects use Python's standard library unless a project says otherwise.
-Start with a project's README and run its tests from that project directory.
-Provider request examples are offline by default; no API keys or live model
-calls are needed.
+Tools use Python's standard library unless a tool says otherwise. Start with a
+tool's README and run its tests from that tool directory. Provider request
+examples are offline by default; no API keys or live model calls are needed.
